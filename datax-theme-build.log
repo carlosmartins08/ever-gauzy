@@ -1,0 +1,286 @@
+﻿yarn run v1.22.22
+$ C:\Users\leobe\AppData\Local\Datax08\GitImportPreparation\independent-bee3f887cdf1df21f2aebc8f3ee955db6a90f183\node_modules\.bin\nx build ui-core --skipNxCache --outputStyle=static
+
+ NX   Running target build for project ui-core and 5 tasks it depends on:
+
+
+
+> nx run constants:build
+
+(node:27608) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "constants"...
+Done compiling TypeScript files for project "constants".
+
+> nx run ui-config:setup-env:development
+
+(node:25444) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:28608) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[2K[1G[2m$ yarn generate-env:dev && yarn replace-env:dev[22m
+(node:3492) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[2K[1G[2m$ cross-env NODE_ENV=development ts-node ../../.scripts/configure.ts --environment=dev[22m
+Is Running in Docker:  [33mfalse[39m
+WARNING: No Google Maps API Key defined in the .env file. Google Maps may not be working!
+WARNING: No Sentry DSN defined in the .env file. Sentry logging may not be working!
+WARNING: No Jitsu keys defined for browser in the .env file. Jitsu analytics may not be working!
+Generating Angular environment file: environment.ts
+Generating Second Angular environment file: environment.prod.ts
+(node:24844) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Generated Angular environment file: C:\Users\leobe\AppData\Local\Datax08\GitImportPreparation\independent-bee3f887cdf1df21f2aebc8f3ee955db6a90f183\packages\ui-config\packages\ui-config\src\lib\environments\environment.ts
+Generated Second Angular environment file: C:\Users\leobe\AppData\Local\Datax08\GitImportPreparation\independent-bee3f887cdf1df21f2aebc8f3ee955db6a90f183\packages\ui-config\packages\ui-config\src\lib\environments\environment.prod.ts
+(node:28520) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[2K[1G[2m$ cross-env NODE_ENV=development node scripts/replace-env.js[22m
+Running replace-envr.js script... C:\Users\leobe\AppData\Local\Datax08\GitImportPreparation\independent-bee3f887cdf1df21f2aebc8f3ee955db6a90f183\packages\ui-config\scripts
+Replacing environment files for production build... development
+Current NODE_ENV: development
+Environments directory path: C:\Users\leobe\AppData\Local\Datax08\GitImportPreparation\independent-bee3f887cdf1df21f2aebc8f3ee955db6a90f183\packages\ui-config\src\lib\environments
+Development build, no file replacement necessary.
+(node:9596) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+> nx run contracts:build
+
+(node:21716) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "contracts"...
+Done compiling TypeScript files for project "contracts".
+
+> nx run ui-config:build:development
+
+(node:28884) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[34mBuilding Angular Package[39m
+[7m[36m[debug] Found primary entry point: @gauzy/ui-config[39m[27m
+[7m[36m[debug] Initializing tsconfig for @gauzy/ui-config[39m[27m
+[7m[36m[debug] Analysing sources for @gauzy/ui-config[39m[27m
+[37m
+------------------------------------------------------------------------------[39m
+[37mBuilding entry point '@gauzy/ui-config'[39m
+[37m------------------------------------------------------------------------------[39m
+- Compiling with Angular sources in full compilation mode.
+[32m√[39m Compiling with Angular sources in full compilation mode.
+- Copying assets
+[32m√[39m Copying assets
+- Writing package manifest
+[7m[36m[debug] Writing package.json[39m[27m
+[7m[36m[debug] Dependency tslib is allowed in 'dependencies'[39m[27m
+[34mi[39m Removing scripts section in package.json as it's considered a potential security vulnerability.
+[34mi[39m Removing devDependencies section in package.json.
+[32m√[39m Writing package manifest
+[32m√[39m Built @gauzy/ui-config
+[32m
+------------------------------------------------------------------------------[39m
+[32mBuilt Angular Package
+- from: C:/Users/leobe/AppData/Local/Datax08/GitImportPreparation/independent-bee3f887cdf1df21f2aebc8f3ee955db6a90f183/packages/ui-config
+- to:   C:/Users/leobe/AppData/Local/Datax08/GitImportPreparation/independent-bee3f887cdf1df21f2aebc8f3ee955db6a90f183/dist/packages/ui-config[39m
+[32m------------------------------------------------------------------------------[39m
+[37m[37m
+Build at: [1m2026-11-20T02:59:32.361Z[22m - Time: [1m1252[22mms
+[39m[39m
+
+> nx run ui-core:build:development
+
+(node:25748) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[34mBuilding Angular Package[39m
+[7m[36m[debug] Found primary entry point: @gauzy/ui-core[39m[27m
+[7m[36m[debug] Found secondary entry points: @gauzy/ui-core/common, @gauzy/ui-core/core, @gauzy/ui-core/icons, @gauzy/ui-core/i18n, @gauzy/ui-core/shared, @gauzy/ui-core/theme[39m[27m
+[7m[36m[debug] Initializing tsconfig for @gauzy/ui-core[39m[27m
+[7m[36m[debug] Initializing tsconfig for @gauzy/ui-core/common[39m[27m
+[7m[36m[debug] Initializing tsconfig for @gauzy/ui-core/core[39m[27m
+[7m[36m[debug] Initializing tsconfig for @gauzy/ui-core/icons[39m[27m
+[7m[36m[debug] Initializing tsconfig for @gauzy/ui-core/i18n[39m[27m
+[7m[36m[debug] Initializing tsconfig for @gauzy/ui-core/shared[39m[27m
+[7m[36m[debug] Initializing tsconfig for @gauzy/ui-core/theme[39m[27m
+[7m[36m[debug] Analysing sources for @gauzy/ui-core[39m[27m
+[7m[36m[debug] Analysing sources for @gauzy/ui-core/common[39m[27m
+[7m[36m[debug] Analysing sources for @gauzy/ui-core/core[39m[27m
+[7m[36m[debug] Found entry point dependency: @gauzy/ui-core/core -> @gauzy/ui-core/common[39m[27m
+[7m[36m[debug] Found entry point dependency: @gauzy/ui-core/core -> @gauzy/ui-core/i18n[39m[27m
+[7m[36m[debug] Analysing sources for @gauzy/ui-core/icons[39m[27m
+[7m[36m[debug] Analysing sources for @gauzy/ui-core/i18n[39m[27m
+[7m[36m[debug] Found entry point dependency: @gauzy/ui-core/i18n -> @gauzy/ui-core/common[39m[27m
+[7m[36m[debug] Analysing sources for @gauzy/ui-core/shared[39m[27m
+[7m[36m[debug] Found entry point dependency: @gauzy/ui-core/shared -> @gauzy/ui-core/core[39m[27m
+[7m[36m[debug] Found entry point dependency: @gauzy/ui-core/shared -> @gauzy/ui-core/i18n[39m[27m
+[7m[36m[debug] Found entry point dependency: @gauzy/ui-core/shared -> @gauzy/ui-core/common[39m[27m
+[7m[36m[debug] Analysing sources for @gauzy/ui-core/theme[39m[27m
+[7m[36m[debug] Found entry point dependency: @gauzy/ui-core/theme -> @gauzy/ui-core/common[39m[27m
+[7m[36m[debug] Found entry point dependency: @gauzy/ui-core/theme -> @gauzy/ui-core/core[39m[27m
+[7m[36m[debug] Found entry point dependency: @gauzy/ui-core/theme -> @gauzy/ui-core/i18n[39m[27m
+[7m[36m[debug] Found entry point dependency: @gauzy/ui-core/theme -> @gauzy/ui-core/shared[39m[27m
+[7m[36m[debug] Found entry point dependency: @gauzy/ui-core/theme -> @gauzy/ui-core/icons[39m[27m
+[37m
+------------------------------------------------------------------------------[39m
+[37mBuilding entry point '@gauzy/ui-core'[39m
+[37m------------------------------------------------------------------------------[39m
+- Compiling with Angular sources in full compilation mode.
+[32m√[39m Compiling with Angular sources in full compilation mode.
+- Copying assets
+[32m√[39m Copying assets
+- Writing package manifest
+[7m[36m[debug] Writing package.json[39m[27m
+[7m[36m[debug] Dependency @ali-hm/angular-tree-component is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @angular-slider/ngx-slider is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @angular/animations is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @angular/cdk is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @angular/forms is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @angular/material is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @angular/platform-browser is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @angular/router is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @bluehalo/ngx-leaflet is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @datorama/akita is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @electron/remote is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @fortawesome/angular-fontawesome is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @fortawesome/fontawesome-free is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @fortawesome/fontawesome-svg-core is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @fortawesome/free-brands-svg-icons is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @fortawesome/free-regular-svg-icons is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @fortawesome/free-solid-svg-icons is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @fullcalendar/angular is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @fullcalendar/bootstrap is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @fullcalendar/core is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @fullcalendar/daygrid is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @fullcalendar/interaction is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @fullcalendar/moment-timezone is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @fullcalendar/timegrid is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @gauzy/constants is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @gauzy/contracts is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @gauzy/ui-config is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @jitsu/js is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @kurkle/color is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @nebular/auth is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @nebular/bootstrap is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @nebular/security is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @nebular/theme is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @ng-icons/core is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @ng-icons/tabler-icons is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @ng-maps/core is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @ng-maps/google is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @ng-select/ng-select is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @ngneat/until-destroy is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @ngx-translate/core is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @ngx-translate/http-loader is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @sentry/angular is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @sentry/core is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @tiptap/core is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @tiptap/extension-highlight is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @tiptap/extension-image is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @tiptap/extension-subscript is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @tiptap/extension-superscript is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @tiptap/extension-table is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @tiptap/extension-task-item is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @tiptap/extension-task-list is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @tiptap/extension-text-align is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @tiptap/extension-text-style is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @tiptap/html is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @tiptap/pm is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency @tiptap/starter-kit is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency angular2-smart-table is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency bootstrap is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency camelcase is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency chart.js is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency chartjs-plugin-annotation is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency date-fns is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency date-holidays is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency file-saver is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency fullcalendar is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency hotkeys-js is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency leaflet is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency moment is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency moment-range is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency moment-timezone is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency ng2-charts is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency ng2-file-upload is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency ngx-clipboard is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency ngx-color-picker is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency ngx-cookie-service is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency ngx-countdown is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency ngx-daterangepicker-material is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency ngx-draggable-dom is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency ngx-infinite-scroll is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency ngx-moment is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency ngx-permissions is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency randomcolor is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency slugify is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency swiper is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency tslib is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency underscore is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency underscore.string is allowed in 'dependencies'[39m[27m
+[7m[36m[debug] Dependency uuid is allowed in 'dependencies'[39m[27m
+[34mi[39m Removing scripts section in package.json as it's considered a potential security vulnerability.
+[34mi[39m Removing devDependencies section in package.json.
+[32m√[39m Writing package manifest
+[32m√[39m Built @gauzy/ui-core
+[37m
+------------------------------------------------------------------------------[39m
+[37mBuilding entry point '@gauzy/ui-core/common'[39m
+[37m------------------------------------------------------------------------------[39m
+- Compiling with Angular sources in full compilation mode.
+[32m√[39m Compiling with Angular sources in full compilation mode.
+[32m√[39m Built @gauzy/ui-core/common
+[37m
+------------------------------------------------------------------------------[39m
+[37mBuilding entry point '@gauzy/ui-core/i18n'[39m
+[37m------------------------------------------------------------------------------[39m
+- Compiling with Angular sources in full compilation mode.
+[32m√[39m Compiling with Angular sources in full compilation mode.
+[32m√[39m Built @gauzy/ui-core/i18n
+[37m
+------------------------------------------------------------------------------[39m
+[37mBuilding entry point '@gauzy/ui-core/core'[39m
+[37m------------------------------------------------------------------------------[39m
+- Compiling with Angular sources in full compilation mode.
+[32m√[39m Compiling with Angular sources in full compilation mode.
+[32m√[39m Built @gauzy/ui-core/core
+[37m
+------------------------------------------------------------------------------[39m
+[37mBuilding entry point '@gauzy/ui-core/shared'[39m
+[37m------------------------------------------------------------------------------[39m
+- Compiling with Angular sources in full compilation mode.
+[32m√[39m Compiling with Angular sources in full compilation mode.
+[32m√[39m Built @gauzy/ui-core/shared
+[37m
+------------------------------------------------------------------------------[39m
+[37mBuilding entry point '@gauzy/ui-core/icons'[39m
+[37m------------------------------------------------------------------------------[39m
+- Compiling with Angular sources in full compilation mode.
+[32m√[39m Compiling with Angular sources in full compilation mode.
+[32m√[39m Built @gauzy/ui-core/icons
+[37m
+------------------------------------------------------------------------------[39m
+[37mBuilding entry point '@gauzy/ui-core/theme'[39m
+[37m------------------------------------------------------------------------------[39m
+- Compiling with Angular sources in full compilation mode.
+[32m√[39m Compiling with Angular sources in full compilation mode.
+[32m√[39m Built @gauzy/ui-core/theme
+[32m
+------------------------------------------------------------------------------[39m
+[32mBuilt Angular Package
+- from: C:/Users/leobe/AppData/Local/Datax08/GitImportPreparation/independent-bee3f887cdf1df21f2aebc8f3ee955db6a90f183/packages/ui-core
+- to:   C:/Users/leobe/AppData/Local/Datax08/GitImportPreparation/independent-bee3f887cdf1df21f2aebc8f3ee955db6a90f183/dist/packages/ui-core[39m
+[32m------------------------------------------------------------------------------[39m
+[37m[37m
+Build at: [1m2026-11-20T03:00:25.007Z[22m - Time: [1m50347[22mms
+[39m[39m
+
+
+
+ NX   Successfully ran target build for project ui-core and 5 tasks it depends on
+
+
+  Run duration:      1m 15s
+  Cache:             Skipped (--skip-nx-cache)
+  Critical path:     1m 14s (4 tasks)
+  Recoverable time:  <1ms
+
+  Recommendations:
+    - Cache: drop --skip-nx-cache to restore unchanged tasks instantly.
+    - Speed up or split the longest tasks on the critical path:
+        ui-core:build:development    52.8s
+Done in 94.03s.

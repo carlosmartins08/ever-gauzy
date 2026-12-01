@@ -1,0 +1,28 @@
+ INSECURE SECRET  JWT_SECRET is set to a value published in the Gauzy repository. Anyone can forge tokens or sessions signed with it. Use it for local development only; set a strong unique value (e.g. `openssl rand -hex 64`) anywhere else.
+ INSECURE SECRET  JWT_REFRESH_TOKEN_SECRET is set to a value published in the Gauzy repository. Anyone can forge tokens or sessions signed with it. Use it for local development only; set a strong unique value (e.g. `openssl rand -hex 64`) anywhere else.
+ INSECURE SECRET  JWT_VERIFICATION_TOKEN_SECRET is set to a value published in the Gauzy repository. Anyone can forge tokens or sessions signed with it. Use it for local development only; set a strong unique value (e.g. `openssl rand -hex 64`) anywhere else.
+ INSECURE SECRET  EXPRESS_SESSION_SECRET is set to a value published in the Gauzy repository. Anyone can forge tokens or sessions signed with it. Use it for local development only; set a strong unique value (e.g. `openssl rand -hex 64`) anywhere else.
+ INSECURE SECRETS: JWT_SECRET, JWT_REFRESH_TOKEN_SECRET, JWT_VERIFICATION_TOKEN_SECRET, EXPRESS_SESSION_SECRET 
+Generate strong, unique values (e.g. `openssl rand -hex 64`) and provide them via environment variables before deploying. Default secrets let anyone forge authentication tokens and sessions; unset secrets are replaced by a random value that lives only as long as this process.
+ENCRYPTION_KEY is not set. Generating a temporary key for this session. This is not secure for production!
+⚠️ Auth0 configuration is missing some required values. Defaulting to "disabled".
+⚠️ Fiverr authentication configuration is incomplete. Defaulting to "disabled".
+⚠️ Facebook OAuth configuration is incomplete. Defaulting to "disabled".
+⚠️ GitHub OAuth configuration is incomplete. Defaulting to "disabled".
+⚠️ Google OAuth configuration is incomplete. Defaulting to "disabled".
+⚠️ LinkedIn OAuth configuration is incomplete. Defaulting to "disabled".
+⚠️ Microsoft OAuth configuration is incomplete. Defaulting to "disabled".
+⚠️ Twitter OAuth configuration is incomplete. Defaulting to "disabled".
+Octokit App initialization skipped: Missing appId or privateKey.
+Probot App initialization skipped: Missing appId or privateKey.
+Error occurred while retrieving integration tenant settings: The requested record was not found
+Error occurred while retrieving integration tenant settings: The requested record was not found
+Error occurred while retrieving integration tenant settings: The requested record was not found
+Error occurred while retrieving integration tenant settings: The requested record was not found
+Error occurred while retrieving integration tenant settings: The requested record was not found
+Error occurred while retrieving integration tenant settings: The requested record was not found
+Error occurred while retrieving integration tenant settings: The requested record was not found
+Error occurred while retrieving integration tenant settings: The requested record was not found
+Error occurred while retrieving integration tenant settings: The requested record was not found
+Error occurred while retrieving integration tenant settings: The requested record was not found
+Error occurred while retrieving integration tenant settings: The requested record was not found

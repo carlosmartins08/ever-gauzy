@@ -1,0 +1,619 @@
+﻿yarn run v1.22.22
+$ C:\Users\leobe\AppData\Local\Datax08\GitImportPreparation\independent-bee3f887cdf1df21f2aebc8f3ee955db6a90f183\node_modules\.bin\nx build api --configuration=development --parallel=1 --outputStyle=static
+
+ NX   Running target build for project api and 83 tasks it depends on:
+
+
+
+> nx run constants:build  [local cache]
+
+(node:19748) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "constants"...
+Done compiling TypeScript files for project "constants".
+
+> nx run contracts:build  [local cache]
+
+(node:16760) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "contracts"...
+Done compiling TypeScript files for project "contracts".
+
+> nx run common:build
+
+(node:17460) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "common"...
+Done compiling TypeScript files for project "common".
+
+> nx run utils:build
+
+(node:7148) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "utils"...
+Done compiling TypeScript files for project "utils".
+
+> nx run config:build
+
+(node:25180) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "config"...
+Done compiling TypeScript files for project "config".
+
+> nx run plugin:build
+
+(node:16776) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin"...
+Done compiling TypeScript files for project "plugin".
+
+> nx run scheduler:build
+
+(node:26416) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "scheduler"...
+Done compiling TypeScript files for project "scheduler".
+
+> nx run auth:build
+
+(node:5260) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "auth"...
+Done compiling TypeScript files for project "auth".
+
+> nx run core:build
+
+(node:11100) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "core"...
+Done compiling TypeScript files for project "core".
+
+> nx run plugin-ai-chat:build
+
+(node:25500) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-ai-chat"...
+Done compiling TypeScript files for project "plugin-ai-chat".
+
+> nx run plugin-inbox:build
+
+(node:8576) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-inbox"...
+Done compiling TypeScript files for project "plugin-inbox".
+
+> nx run plugin-pricing:build
+
+(node:10724) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-pricing"...
+Done compiling TypeScript files for project "plugin-pricing".
+
+> nx run plugin-inventory:build
+
+(node:11880) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-inventory"...
+Done compiling TypeScript files for project "plugin-inventory".
+
+> nx run plugin-ever-instance:build
+
+(node:6976) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-ever-instance"...
+Done compiling TypeScript files for project "plugin-ever-instance".
+
+> nx run plugin-docs:build
+
+(node:2220) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-docs"...
+Done compiling TypeScript files for project "plugin-docs".
+
+> nx run plugin-catalog:build
+
+(node:17160) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-catalog"...
+Done compiling TypeScript files for project "plugin-catalog".
+
+> nx run plugin-cart:build
+
+(node:10496) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-cart"...
+Done compiling TypeScript files for project "plugin-cart".
+
+> nx run plugin-subscription:build
+
+(node:25180) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-subscription"...
+Done compiling TypeScript files for project "plugin-subscription".
+
+> nx run plugin-tax:build
+
+(node:6840) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-tax"...
+Done compiling TypeScript files for project "plugin-tax".
+
+> nx run plugin-order:build
+
+(node:19504) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-order"...
+Done compiling TypeScript files for project "plugin-order".
+
+> nx run plugin-auth-zitadel:build
+
+(node:29836) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-auth-zitadel"...
+Done compiling TypeScript files for project "plugin-auth-zitadel".
+
+> nx run plugin-fulfillment:build
+
+(node:4596) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-fulfillment"...
+Done compiling TypeScript files for project "plugin-fulfillment".
+
+> nx run plugin-returns:build
+
+(node:29872) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-returns"...
+Done compiling TypeScript files for project "plugin-returns".
+
+> nx run plugin-promotion:build
+
+(node:29968) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-promotion"...
+Done compiling TypeScript files for project "plugin-promotion".
+
+> nx run plugin-search:build
+
+(node:26056) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-search"...
+Done compiling TypeScript files for project "plugin-search".
+
+> nx run plugin-integration-ai:build
+
+(node:8392) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-integration-ai"...
+Done compiling TypeScript files for project "plugin-integration-ai".
+
+> nx run plugin-job-proposal:build
+
+(node:30032) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-job-proposal"...
+Done compiling TypeScript files for project "plugin-job-proposal".
+
+> nx run plugin-ever-connect:build
+
+(node:24824) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-ever-connect"...
+Done compiling TypeScript files for project "plugin-ever-connect".
+
+> nx run plugin-integration-ever-async:build
+
+(node:2536) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-integration-ever-async"...
+Done compiling TypeScript files for project "plugin-integration-ever-async".
+
+> nx run plugin-ever-stats:build
+
+(node:1428) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-ever-stats"...
+Done compiling TypeScript files for project "plugin-ever-stats".
+
+> nx run plugin-posthog:build
+
+(node:21128) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-posthog"...
+Done compiling TypeScript files for project "plugin-posthog".
+
+> nx run plugin-registry:build
+
+(node:30644) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-registry"...
+Done compiling TypeScript files for project "plugin-registry".
+
+> nx run plugin-integration-github:build
+
+(node:14396) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-integration-github"...
+Done compiling TypeScript files for project "plugin-integration-github".
+
+> nx run plugin-integration-ever-works:build
+
+(node:12736) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-integration-ever-works"...
+Done compiling TypeScript files for project "plugin-integration-ever-works".
+
+> nx run plugin-warehouse:build
+
+(node:25924) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-warehouse"...
+Done compiling TypeScript files for project "plugin-warehouse".
+
+> nx run plugin-payment:build
+
+(node:29444) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-payment"...
+Done compiling TypeScript files for project "plugin-payment".
+
+> nx run plugin-purchasing:build
+
+(node:24960) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-purchasing"...
+Done compiling TypeScript files for project "plugin-purchasing".
+
+> nx run plugin-marketplace:build
+
+(node:9444) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-marketplace"...
+Done compiling TypeScript files for project "plugin-marketplace".
+
+> nx run plugin-entitlement:build
+
+(node:24436) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-entitlement"...
+Done compiling TypeScript files for project "plugin-entitlement".
+
+> nx run plugin-job-search:build
+
+(node:19972) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-job-search"...
+Done compiling TypeScript files for project "plugin-job-search".
+
+> nx run plugin-chat:build
+
+(node:24948) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-chat"...
+Done compiling TypeScript files for project "plugin-chat".
+
+> nx run plugin-knowledge-base:build
+
+(node:8320) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-knowledge-base"...
+Done compiling TypeScript files for project "plugin-knowledge-base".
+
+> nx run plugin-integration-trello:build
+
+(node:17520) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-integration-trello"...
+Done compiling TypeScript files for project "plugin-integration-trello".
+
+> nx run plugin-integration-linear:build
+
+(node:3160) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-integration-linear"...
+Done compiling TypeScript files for project "plugin-integration-linear".
+
+> nx run plugin-realtime:build
+
+(node:29176) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-realtime"...
+Done compiling TypeScript files for project "plugin-realtime".
+
+> nx run plugin-integration-asana:build
+
+(node:27936) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-integration-asana"...
+Done compiling TypeScript files for project "plugin-integration-asana".
+
+> nx run plugin-camshot:build
+
+(node:11068) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-camshot"...
+Done compiling TypeScript files for project "plugin-camshot".
+
+> nx run plugin-integration-activepieces:build
+
+(node:26776) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-integration-activepieces"...
+Done compiling TypeScript files for project "plugin-integration-activepieces".
+
+> nx run plugin-integration-sim:build
+
+(node:28248) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-integration-sim"...
+Done compiling TypeScript files for project "plugin-integration-sim".
+
+> nx run plugin-integration-upwork:build
+
+(node:24480) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-integration-upwork"...
+Done compiling TypeScript files for project "plugin-integration-upwork".
+
+> nx run plugin-email-provider-ses:build
+
+(node:26908) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-email-provider-ses"...
+Done compiling TypeScript files for project "plugin-email-provider-ses".
+
+> nx run plugin-integration-make-com:build
+
+(node:29568) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-integration-make-com"...
+Done compiling TypeScript files for project "plugin-integration-make-com".
+
+> nx run plugin-soundshot:build
+
+(node:26764) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-soundshot"...
+Done compiling TypeScript files for project "plugin-soundshot".
+
+> nx run plugin-integration-zapier:build
+
+(node:20720) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-integration-zapier"...
+Done compiling TypeScript files for project "plugin-integration-zapier".
+
+> nx run plugin-videos:build
+
+(node:14624) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-videos"...
+Done compiling TypeScript files for project "plugin-videos".
+
+> nx run plugin-email-provider-sendgrid:build
+
+(node:2444) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-email-provider-sendgrid"...
+Done compiling TypeScript files for project "plugin-email-provider-sendgrid".
+
+> nx run plugin-email-provider-resend:build
+
+(node:8364) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-email-provider-resend"...
+Done compiling TypeScript files for project "plugin-email-provider-resend".
+
+> nx run plugin-integration-hubstaff:build
+
+(node:3936) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-integration-hubstaff"...
+Done compiling TypeScript files for project "plugin-integration-hubstaff".
+
+> nx run plugin-ai-provider-openai:build
+
+(node:27528) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-ai-provider-openai"...
+Done compiling TypeScript files for project "plugin-ai-provider-openai".
+
+> nx run plugin-ai-provider-vercel-gateway:build
+
+(node:29908) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-ai-provider-vercel-gateway"...
+Done compiling TypeScript files for project "plugin-ai-provider-vercel-gateway".
+
+> nx run plugin-email-provider-mailgun:build
+
+(node:16112) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-email-provider-mailgun"...
+Done compiling TypeScript files for project "plugin-email-provider-mailgun".
+
+> nx run plugin-ai-provider-deepgram:build
+
+(node:26980) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-ai-provider-deepgram"...
+Done compiling TypeScript files for project "plugin-ai-provider-deepgram".
+
+> nx run plugin-ai-provider-localai:build
+
+(node:19808) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-ai-provider-localai"...
+Done compiling TypeScript files for project "plugin-ai-provider-localai".
+
+> nx run plugin-sentry:build
+
+(node:26284) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-sentry"...
+Done compiling TypeScript files for project "plugin-sentry".
+
+> nx run plugin-integration-plane:build
+
+(node:25068) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-integration-plane"...
+Done compiling TypeScript files for project "plugin-integration-plane".
+
+> nx run plugin-ai-provider-whisper-cpp:build
+
+(node:19412) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-ai-provider-whisper-cpp"...
+Done compiling TypeScript files for project "plugin-ai-provider-whisper-cpp".
+
+> nx run plugin-auth-keycloak:build
+
+(node:29068) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-auth-keycloak"...
+Done compiling TypeScript files for project "plugin-auth-keycloak".
+
+> nx run plugin-changelog:build
+
+(node:29292) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-changelog"...
+Done compiling TypeScript files for project "plugin-changelog".
+
+> nx run plugin-email-provider-postmark:build
+
+(node:26916) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-email-provider-postmark"...
+Done compiling TypeScript files for project "plugin-email-provider-postmark".
+
+> nx run plugin-ai-provider-anthropic:build
+
+(node:18248) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-ai-provider-anthropic"...
+Done compiling TypeScript files for project "plugin-ai-provider-anthropic".
+
+> nx run plugin-ai-provider-groq:build
+
+(node:27868) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-ai-provider-groq"...
+Done compiling TypeScript files for project "plugin-ai-provider-groq".
+
+> nx run plugin-jitsu-analytics:build
+
+(node:14504) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-jitsu-analytics"...
+Done compiling TypeScript files for project "plugin-jitsu-analytics".
+
+> nx run plugin-ai-provider-speaches:build
+
+(node:5616) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-ai-provider-speaches"...
+Done compiling TypeScript files for project "plugin-ai-provider-speaches".
+
+> nx run plugin-ai-provider-mistral:build
+
+(node:9696) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-ai-provider-mistral"...
+Done compiling TypeScript files for project "plugin-ai-provider-mistral".
+
+> nx run plugin-product-reviews:build
+
+(node:6976) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-product-reviews"...
+Done compiling TypeScript files for project "plugin-product-reviews".
+
+> nx run plugin-ai-provider-gauzy-ai:build
+
+(node:26236) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-ai-provider-gauzy-ai"...
+Done compiling TypeScript files for project "plugin-ai-provider-gauzy-ai".
+
+> nx run plugin-ai-provider-elevenlabs:build
+
+(node:14080) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-ai-provider-elevenlabs"...
+Done compiling TypeScript files for project "plugin-ai-provider-elevenlabs".
+
+> nx run plugin-ai-provider-grok:build
+
+(node:9108) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-ai-provider-grok"...
+Done compiling TypeScript files for project "plugin-ai-provider-grok".
+
+> nx run plugin-ai-provider-openrouter:build
+
+(node:3156) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-ai-provider-openrouter"...
+Done compiling TypeScript files for project "plugin-ai-provider-openrouter".
+
+> nx run plugin-ai-provider-gemini:build
+
+(node:29780) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-ai-provider-gemini"...
+Done compiling TypeScript files for project "plugin-ai-provider-gemini".
+
+> nx run plugin-ai-provider-openai-compatible:build
+
+(node:27512) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-ai-provider-openai-compatible"...
+Done compiling TypeScript files for project "plugin-ai-provider-openai-compatible".
+
+> nx run plugin-auth-oidc:build
+
+(node:30100) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-auth-oidc"...
+Done compiling TypeScript files for project "plugin-auth-oidc".
+
+> nx run plugin-integration-jira:build
+
+(node:19648) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Compiling TypeScript files for project "plugin-integration-jira"...
+Done compiling TypeScript files for project "plugin-integration-jira".
+
+> nx run api:build:development
+
+(node:6276) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+The `@nx/webpack:webpack` executor is deprecated and will be removed in Nx v24. Run `nx g @nx/webpack:convert-to-inferred` to migrate to the `@nx/webpack/plugin` inferred targets. See https://nx.dev/docs/guides/tasks--caching/convert-to-inferred for details.
+Using custom Webpack Config -> __dirname: C:\Users\leobe\AppData\Local\Datax08\GitImportPreparation\independent-bee3f887cdf1df21f2aebc8f3ee955db6a90f183\apps\api\config
+Using custom Webpack Config -> process.cwd: C:\Users\leobe\AppData\Local\Datax08\GitImportPreparation\independent-bee3f887cdf1df21f2aebc8f3ee955db6a90f183
+The `composePlugins`, `withNx`, and `withWeb` config helpers from `@nx/webpack` are deprecated and will be removed in Nx v24. They produce an Nx-specific config function that only runs under the `@nx/webpack:webpack` executor. Migrate to a standard webpack config that uses `NxAppWebpackPlugin` (from `@nx/webpack/app-plugin`) under the inferred `@nx/webpack/plugin` by running `nx g @nx/webpack:convert-to-inferred`. See https://nx.dev/docs/guides/tasks--caching/convert-to-inferred for details.
+   @gauzy/config environment for this build: development
+   Skipped 12 UI package(s)
+✔️ Copying all built package folders to dist node_modules: 486.112ms
+   Found and copying 101 package(s)
+(node:27656) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:18540) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+webpack compiled [1m[32msuccessfully[39m[22m (5076a88b80d915c7)
+
+
+
+ NX   Successfully ran target build for project api and 83 tasks it depends on
+
+Nx read the output from the cache instead of running the command for 2 out of 84 tasks.
+
+  Run duration:      16m 53s
+  Cache:             2/84 hit (2%)
+  Critical path:     6m 36s (12 tasks)
+  Recoverable time:  10m 17s (61% of the run)
+
+  Recommendation: Increase parallelism to recover up to 10m 17s → https://nx.dev/docs/concepts/ci-concepts/parallelization-distribution?utm_source=nx-cli&utm_medium=cli&utm_campaign=performance-report&utm_content=parallelization.
+Done in 1027.23s.
