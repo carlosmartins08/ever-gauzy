@@ -12,6 +12,7 @@
 	"targets": {
 		"build": {
 			"executor": "@angular-builders/custom-webpack:browser",
+			"inputs": ["production", "^production", "{workspaceRoot}/packages/ui-core/static/**/*", "{workspaceRoot}/apps/desktop/src/assets/fonts/inter/**/*"],
 			"options": {
 				"preserveSymlinks": true,
 				"aot": true,
@@ -30,6 +31,16 @@
 					"apps/gauzy/src/favicon.ico",
 					"apps/gauzy/src/assets",
 					"apps/gauzy/src/manifest.json",
+					{
+						"glob": "Inter-{Regular,Medium,SemiBold,Bold}.ttf",
+						"input": "apps/desktop/src/assets/fonts/inter/static",
+						"output": "assets/fonts/inter/static/"
+					},
+					{
+						"glob": "OFL.txt",
+						"input": "apps/desktop/src/assets/fonts/inter",
+						"output": "assets/fonts/inter/"
+					},
 					"apps/gauzy/src/silent-refresh.html",
 					{
 						"glob": "**/*",
@@ -197,6 +208,7 @@
 		},
 		"desktop-ui": {
 			"executor": "@angular-builders/custom-webpack:browser",
+			"inputs": ["production", "^production", "{workspaceRoot}/packages/ui-core/static/**/*", "{workspaceRoot}/apps/desktop/src/assets/fonts/inter/**/*"],
 			"outputs": ["{options.outputPath}"],
 			"defaultConfiguration": "development",
 			"options": {
@@ -215,6 +227,16 @@
 					"apps/gauzy/src/favicon.ico",
 					"apps/gauzy/src/assets",
 					"apps/gauzy/src/manifest.json",
+					{
+						"glob": "Inter-{Regular,Medium,SemiBold,Bold}.ttf",
+						"input": "apps/desktop/src/assets/fonts/inter/static",
+						"output": "assets/fonts/inter/static/"
+					},
+					{
+						"glob": "OFL.txt",
+						"input": "apps/desktop/src/assets/fonts/inter",
+						"output": "assets/fonts/inter/"
+					},
 					"apps/gauzy/src/silent-refresh.html",
 					{
 						"glob": "**/*",
@@ -322,6 +344,7 @@
 		},
 		"server-ui": {
 			"executor": "@angular-builders/custom-webpack:browser",
+			"inputs": ["production", "^production", "{workspaceRoot}/packages/ui-core/static/**/*", "{workspaceRoot}/apps/desktop/src/assets/fonts/inter/**/*"],
 			"outputs": ["{options.outputPath}"],
 			"defaultConfiguration": "development",
 			"options": {
@@ -340,6 +363,16 @@
 					"apps/gauzy/src/favicon.ico",
 					"apps/gauzy/src/assets",
 					"apps/gauzy/src/manifest.json",
+					{
+						"glob": "Inter-{Regular,Medium,SemiBold,Bold}.ttf",
+						"input": "apps/desktop/src/assets/fonts/inter/static",
+						"output": "assets/fonts/inter/static/"
+					},
+					{
+						"glob": "OFL.txt",
+						"input": "apps/desktop/src/assets/fonts/inter",
+						"output": "assets/fonts/inter/"
+					},
 					"apps/gauzy/src/silent-refresh.html",
 					{
 						"glob": "**/*",

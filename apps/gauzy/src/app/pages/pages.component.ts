@@ -121,7 +121,7 @@ export class PagesComponent extends TranslationBaseComponent implements AfterVie
 				link: `/pages/reports/${item.slug}`,
 				icon: item.iconClass,
 				data: {
-					translationKey: item.name
+					translationKey: this.reportTranslationKey(item.slug, item.name)
 				}
 			}));
 
@@ -133,6 +133,24 @@ export class PagesComponent extends TranslationBaseComponent implements AfterVie
 	/**
 	 * Executes after the view initialization.
 	 */
+	/** Translate seeded labels only; preserve custom organization/report names. */
+	public reportTranslationKey(slug: string, name: string): string {
+		const seeded: Record<string, { name: string; key: string }> = {
+			'time-activity': { name: 'Time & Activity', key: 'REPORT_PAGE.TIME_AND_ACTIVITY_REPORT' },
+			'weekly': { name: 'Weekly', key: 'REPORT_PAGE.WEEKLY_TIME_AND_ACTIVITY_REPORT' },
+			'apps-urls': { name: 'Apps & URLs', key: 'REPORT_PAGE.APPS_AND_URLS_REPORT' },
+			'manual-time-edits': { name: 'Manual time edits', key: 'REPORT_PAGE.MANUAL_TIME_EDIT_REPORT' },
+			'expense': { name: 'Expense', key: 'REPORT_PAGE.EXPENSES_REPORT' },
+			'amounts-owed': { name: 'Amounts owed', key: 'REPORT_PAGE.AMOUNT_OWED' },
+			'payments': { name: 'Payments', key: 'REPORT_PAGE.PAYMENT_REPORT' },
+			'weekly-limits': { name: 'Weekly limits', key: 'REPORT_PAGE.WEEKLY_LIMIT_REPORT' },
+			'daily-limits': { name: 'Daily limits', key: 'REPORT_PAGE.DAILY_LIMIT_REPORT' },
+			'project-budgets': { name: 'Project budgets', key: 'REPORT_PAGE.PROJECT_BUDGET_REPORTS' },
+			'client-budgets': { name: 'Client budgets', key: 'REPORT_PAGE.CLIENT_BUDGET_REPORTS' }
+		};
+		return seeded[slug]?.name === name ? seeded[slug].key : name;
+	}
+
 	ngAfterViewInit(): void {
 		// Merge observables to handle changes in job matching entity settings
 		const merge$ = merge(

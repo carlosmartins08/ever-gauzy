@@ -81,7 +81,11 @@ export function createInitialPersistState(): PersistState {
 	const serverConnection = parseInt(localStorage.getItem('serverConnection')) || null;
 	const preferredLanguage = localStorage.getItem('preferredLanguage') || null;
 	const componentLayout = localStorage.getItem('componentLayout') || [];
-	const themeName = localStorage.getItem('themeName') || null;
+	// Match the approved Datax08 bootstrap migration; other named themes remain valid.
+	const savedTheme = localStorage.getItem('themeName');
+	const themeName = !savedTheme || savedTheme === 'gauzy-light' || savedTheme === 'gauzy-dark'
+		? 'datax08-light'
+		: savedTheme;
 	const widgets = JSON.parse(localStorage.getItem('_widgets'));
 	const windows = JSON.parse(localStorage.getItem('_windows'));
 	const tenantId = localStorage.getItem('_tenantId') || null;

@@ -9,7 +9,7 @@ import {
 	DARK_THEME,
 	DEFAULT_THEME,
 	GAUZY_DARK,
-	GAUZY_LIGHT,
+	DATAX08_LIGHT,
 	MATERIAL_DARK_THEME,
 	MATERIAL_LIGHT_THEME
 } from '../../../../../themes';
@@ -26,8 +26,8 @@ export class ThemeSelectorComponent implements OnInit {
 	_themes = [
 		{
 			light: {
-				value: GAUZY_LIGHT.name,
-				name: 'SETTINGS_MENU.GAUZY_LIGHT',
+				value: DATAX08_LIGHT.name,
+				name: 'Datax 08',
 				imageUrl: 'assets/images/themes/gauzy_light.png'
 			},
 			dark: {
@@ -77,7 +77,7 @@ export class ThemeSelectorComponent implements OnInit {
 	switch: Observable<boolean> = new Observable<boolean>();
 	switch$: BehaviorSubject<boolean> = new BehaviorSubject<boolean>(false);
 
-	currentTheme = GAUZY_LIGHT.name;
+	currentTheme = DATAX08_LIGHT.name;
 
 	currentTheme$: BehaviorSubject<string> = new BehaviorSubject<string>(null);
 

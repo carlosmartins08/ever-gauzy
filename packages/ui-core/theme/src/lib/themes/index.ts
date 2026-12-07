@@ -11,3 +11,5 @@ export * from './material/theme.material-light';
 // ### Gauzy Themes
 export * from './gauzy/theme.gauzy-dark';
 export * from './gauzy/theme.gauzy-light';
+
+export * from './gauzy/theme.datax08-light';

@@ -17,7 +17,7 @@
 				<span class="kpi-text">
 					<span class="kpi-label">{{ 'DASHBOARD_PAGE.TITLE.TOTAL_INCOME' | translate }}</span>
 					<span class="kpi-value">
-						{{ totals.income | currency : $safeNavigationMigration(organization?.currency) | position : $safeNavigationMigration(organization?.currencyPosition) }}
+						{{ formatCurrency(totals.income) }}
 					</span>
 					<span class="kpi-meta">
 						{{ 'DASHBOARD_PAGE.ACCOUNTING_VIEW.EMPLOYEES_COUNT' | translate : { count: employeeCount } }}
@@ -30,7 +30,7 @@
 				<span class="kpi-text">
 					<span class="kpi-label">{{ 'DASHBOARD_PAGE.TITLE.TOTAL_EXPENSES' | translate }}</span>
 					<span class="kpi-value">
-						{{ totals.expense | currency : $safeNavigationMigration(organization?.currency) | position : $safeNavigationMigration(organization?.currencyPosition) }}
+						{{ formatCurrency(totals.expense) }}
 					</span>
 					@if (percentOfIncome(totals.expense); as percent) {
 					<span class="kpi-meta">
@@ -45,7 +45,7 @@
 				<span class="kpi-text">
 					<span class="kpi-label">{{ 'DASHBOARD_PAGE.TITLE.PROFIT' | translate }}</span>
 					<span class="kpi-value">
-						{{ totals.profit | currency : $safeNavigationMigration(organization?.currency) | position : $safeNavigationMigration(organization?.currencyPosition) }}
+						{{ formatCurrency(totals.profit) }}
 					</span>
 					@if (percentOfIncome(totals.profit); as percent) {
 					<span class="kpi-meta">
@@ -61,7 +61,7 @@
 				<span class="kpi-text">
 					<span class="kpi-label">{{ 'DASHBOARD_PAGE.TITLE.TOTAL_BONUS' | translate }}</span>
 					<span class="kpi-value">
-						{{ totals.bonus | currency : $safeNavigationMigration(organization?.currency) | position : $safeNavigationMigration(organization?.currencyPosition) }}
+						{{ formatCurrency(totals.bonus) }}
 					</span>
 					@if (percentOfIncome(totals.bonus); as percent) {
 					<span class="kpi-meta">
@@ -258,7 +258,7 @@
 					</div>
 					<div class="breakdown-cell is-amount is-income" role="cell">
 						<span class="amount">
-							{{ row.income || 0 | currency : $safeNavigationMigration(organization?.currency) | position : $safeNavigationMigration(organization?.currencyPosition) }}
+							{{ formatCurrency(row.income || 0) }}
 						</span>
 						<!--
 							Share of the organization's income, so the ranking reads as proportion and not only as order.
@@ -282,14 +282,14 @@
 						}
 					</div>
 					<div class="breakdown-cell is-amount is-muted" role="cell">
-						{{ row.expense || 0 | currency : $safeNavigationMigration(organization?.currency) | position : $safeNavigationMigration(organization?.currencyPosition) }}
+						{{ formatCurrency(row.expense || 0) }}
 					</div>
 					<div class="breakdown-cell is-amount is-strong" [class.is-negative]="row.profit < 0" role="cell">
-						{{ row.profit || 0 | currency : $safeNavigationMigration(organization?.currency) | position : $safeNavigationMigration(organization?.currencyPosition) }}
+						{{ formatCurrency(row.profit || 0) }}
 					</div>
 					@if (organization?.bonusType) {
 					<div class="breakdown-cell is-amount" [class.is-negative]="row.bonus < 0" role="cell">
-						{{ row.bonus || 0 | currency : $safeNavigationMigration(organization?.currency) | position : $safeNavigationMigration(organization?.currencyPosition) }}
+						{{ formatCurrency(row.bonus || 0) }}
 					</div>
 					}
 					<div class="breakdown-cell breakdown-affordance" role="cell" aria-hidden="true">
@@ -325,17 +325,17 @@
 					<div class="breakdown-cell breakdown-rank" role="cell"></div>
 					<div class="breakdown-cell" role="cell">{{ 'INVOICES_PAGE.TOTAL' | translate }}</div>
 					<div class="breakdown-cell is-amount" role="cell">
-						{{ visibleTotals.income | currency : $safeNavigationMigration(organization?.currency) | position : $safeNavigationMigration(organization?.currencyPosition) }}
+						{{ formatCurrency(visibleTotals.income) }}
 					</div>
 					<div class="breakdown-cell is-amount" role="cell">
-						{{ visibleTotals.expense | currency : $safeNavigationMigration(organization?.currency) | position : $safeNavigationMigration(organization?.currencyPosition) }}
+						{{ formatCurrency(visibleTotals.expense) }}
 					</div>
 					<div class="breakdown-cell is-amount" [class.is-negative]="visibleTotals.profit < 0" role="cell">
-						{{ visibleTotals.profit | currency : $safeNavigationMigration(organization?.currency) | position : $safeNavigationMigration(organization?.currencyPosition) }}
+						{{ formatCurrency(visibleTotals.profit) }}
 					</div>
 					@if (organization?.bonusType) {
 					<div class="breakdown-cell is-amount" [class.is-negative]="visibleTotals.bonus < 0" role="cell">
-						{{ visibleTotals.bonus | currency : $safeNavigationMigration(organization?.currency) | position : $safeNavigationMigration(organization?.currencyPosition) }}
+						{{ formatCurrency(visibleTotals.bonus) }}
 					</div>
 					}
 					<div class="breakdown-cell" role="cell"></div>

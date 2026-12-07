@@ -52,11 +52,13 @@ import {
 import {
 	COSMIC_THEME,
 	DEFAULT_THEME,
+	DATAX08_LIGHT,
 	GAUZY_DARK,
 	GAUZY_LIGHT,
 	MATERIAL_DARK_THEME,
 	MATERIAL_LIGHT_THEME
 } from './themes';
+import { Datax08ChartThemeService } from './services/datax08-chart-theme.service';
 import { WindowModeBlockScrollService } from './services/window-mode-block-scroll.service';
 import { AppSwitcherComponent } from './components/app-switcher/app-switcher.component';
 import { FooterComponent } from './components/footer/footer.component';
@@ -135,6 +137,8 @@ const EXPORT_IMPORT = [ThemeSidebarModule, MatRippleModule];
 	]
 })
 export class ThemeModule {
+	constructor(_datax08Charts: Datax08ChartThemeService) {}
+
 	/**
 	 * Returns a ModuleWithProviders object that can be used to configure the ThemeModule.
 	 *
@@ -144,7 +148,7 @@ export class ThemeModule {
 		return {
 			ngModule: ThemeModule,
 			providers: [
-				...NbThemeModule.forRoot({ name: GAUZY_LIGHT.name }, [
+				...NbThemeModule.forRoot({ name: DATAX08_LIGHT.name }, [
 					DEFAULT_THEME,
 					COSMIC_THEME,
 					CORPORATE_THEME,
@@ -152,6 +156,7 @@ export class ThemeModule {
 					MATERIAL_LIGHT_THEME,
 					MATERIAL_DARK_THEME,
 					GAUZY_LIGHT,
+					DATAX08_LIGHT,
 					GAUZY_DARK
 				]).providers,
 				WindowModeBlockScrollService

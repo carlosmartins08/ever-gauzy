@@ -1,5 +1,6 @@
 // All @use and @forward statements must come first
 @use 'fonts/google-fonts';
+@use 'fonts/inter-local';
 
 // framework component themes (styles tied to theme variables)
 @use '@nebular/theme/styles/globals' as nb-theme-globals;
@@ -66,4 +67,261 @@
   // Last, so the shadcn container/item split wins over the older overlay rules
   // above (and over the `::ng-deep` leaks coming from component stylesheets).
   @include gauzy-overlay-menus();
+}
+
+// These variables are scoped to the opt-in Datax 08 theme.
+.nb-theme-datax08-light {
+  --dx-font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --dx-brand-black-hover: #262626;
+  --dx-brand-on-black: #ffffff;
+  --dx-accent-olive-mid: #a1a614;
+  --dx-text-muted: #a1a1aa;
+  --dx-border-strong: #0d0d0d;
+  --dx-radius-control: 8px;
+  --dx-status-positive-bg: var(--dx-accent-lime);
+  --dx-status-positive-text: var(--dx-accent-olive-dark);
+  --dx-status-negative-bg: #fee2e2;
+  --dx-status-negative-text: #b91c1c;
+  --dx-duration-fast: 160ms;
+  --dx-duration-normal: 260ms;
+  --dx-bg-canvas: #fafafa;
+  --dx-bg-sidebar: #f2f2f2;
+  --dx-surface-subtle: var(--dx-bg-sidebar);
+  --dx-surface-card: #ffffff;
+  --dx-border-subtle: #e4e4e7;
+  --dx-brand-primary: #0d0d0d;
+  --dx-brand-black: var(--dx-brand-primary);
+  --dx-radius-pill: 9999px;
+  --dx-accent-lime: #ebf21d;
+  --dx-accent-olive: #3e4008;
+  --dx-accent-olive-dark: var(--dx-accent-olive);
+  --dx-text-primary: #0d0d0d;
+  --dx-text-secondary: #52525b;
+  --dx-radius-card: 16px;
+  --dx-page-title-font-size: 1rem;
+  --dx-page-title-font-weight: 600;
+  --dx-page-title-line-height: 1.5rem;
+  --dx-page-title-letter-spacing: -0.01em;
+  --layout-background-color: var(--dx-bg-canvas);
+  --card-background-color: var(--dx-surface-card);
+  --card-border-color: var(--dx-border-subtle);
+  --card-border-radius: var(--dx-radius-card);
+  --sidebar-background-color: var(--dx-bg-sidebar);
+  --gauzy-sidebar-background-1: var(--dx-bg-sidebar);
+  --color-primary-default: var(--dx-brand-primary);
+  --gauzy-page-title-font-size: var(--dx-page-title-font-size);
+  --gauzy-page-title-font-weight: var(--dx-page-title-font-weight);
+  --gauzy-page-title-line-height: var(--dx-page-title-line-height);
+  --gauzy-page-title-letter-spacing: var(--dx-page-title-letter-spacing);
+
+  nb-sidebar[tag='menu-sidebar'] {
+    &, .main-container, .main-container-fixed, .scrollable {
+      background-color: var(--dx-bg-sidebar);
+    }
+
+    ga-menu-item nb-accordion-item-header,
+    ga-children-menu-item .sub-item {
+      transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+    }
+
+    ga-menu-item nb-accordion-item.opened:not(:has(nb-accordion-item-body)) > nb-accordion-item-header,
+    ga-children-menu-item .sub-item.selected {
+      background-color: var(--dx-surface-card);
+      border: 1px solid var(--dx-border-subtle);
+      border-radius: var(--dx-radius-card);
+      color: var(--dx-text-primary);
+      font-weight: 600;
+    }
+
+    ga-menu-item nb-accordion-item-header:focus-visible,
+    ga-children-menu-item .sub-item a:focus-visible {
+      outline: 2px solid var(--dx-text-primary);
+      outline-offset: -2px;
+    }
+  }
+
+  nb-tabset .tabset .tab a.tab-link,
+  nb-route-tabset .route-tabset .route-tab a.tab-link {
+    transition: color 160ms ease, border-color 160ms ease;
+
+    &:focus-visible {
+      outline: 2px solid var(--dx-text-primary);
+      outline-offset: -2px;
+    }
+  }
+
+  nb-tabset .tabset .tab.active a.tab-link,
+  nb-route-tabset .route-tabset .route-tab.active a.tab-link {
+    color: var(--dx-text-primary);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    nb-sidebar[tag='menu-sidebar'] ga-menu-item nb-accordion-item-header,
+    nb-sidebar[tag='menu-sidebar'] ga-children-menu-item .sub-item,
+    nb-tabset .tabset .tab a.tab-link,
+    nb-route-tabset .route-tabset .route-tab a.tab-link {
+      transition: none;
+    }
+  }
+  button[nbButton].dx-modal-cancel {
+    background: var(--dx-surface-card);
+    border: 1px solid var(--dx-border-subtle);
+    color: var(--dx-text-primary);
+    &:hover { background: var(--dx-surface-subtle); border-color: var(--dx-text-primary); }
+    &:focus-visible { outline: 2px solid var(--dx-text-primary); outline-offset: 2px; }
+  }
+
+  .dx-kpi {
+    border: 1px solid var(--dx-border-subtle);
+    border-radius: var(--dx-radius-card);
+    background-color: var(--dx-surface-card);
+    box-shadow: none;
+  }
+
+  .dx-kpi-value {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .dx-badge-positive {
+    color: var(--dx-accent-olive-dark);
+    background-color: var(--dx-accent-lime);
+    border-radius: 9999px;
+  }
+
+  --font-family-primary: var(--dx-font-sans);
+  --font-family-secondary: var(--dx-font-sans);
+  --text-basic-color: var(--dx-text-primary);
+  --text-hint-color: var(--dx-text-secondary);
+  --gauzy-text-color-1: var(--dx-text-primary);
+  --gauzy-text-color-2: var(--dx-text-secondary);
+  --gauzy-card-1: var(--dx-surface-card);
+  --gauzy-card-2: var(--dx-surface-subtle);
+  --gauzy-border-default-color: var(--dx-border-subtle);
+  --gauzy-overlay-border-color: var(--dx-border-subtle);
+  --gauzy-chart-revenue: var(--dx-brand-black);
+  --gauzy-chart-expenses: var(--dx-text-secondary);
+  --gauzy-chart-profit: var(--dx-accent-olive-dark);
+  --gauzy-chart-bonus: var(--dx-text-muted);
+  --gauzy-chart-label: var(--dx-text-secondary);
+  --gauzy-chart-grid: var(--dx-border-subtle);
+
+  font-family: var(--dx-font-sans);
+  font-size-adjust: from-font;
+
+  nb-layout .layout { background: var(--dx-bg-canvas); }
+
+  nb-card {
+    background-color: var(--dx-surface-card);
+    border: 1px solid var(--dx-border-subtle);
+    border-radius: var(--dx-radius-card);
+    box-shadow: none !important;
+    color: var(--dx-text-primary);
+  }
+
+  nb-card-header { color: var(--dx-text-primary); border-bottom-color: var(--dx-border-subtle); }
+
+  ga-single-statistic, ga-accounting-statistic-card, ga-hr-info-card {
+    font-family: var(--dx-font-sans);
+    font-variant-numeric: tabular-nums;
+    .card, .statistic-card, .info-card, .stat-card, .summary-card {
+      background: var(--dx-surface-card);
+      border: 1px solid var(--dx-border-subtle);
+      border-radius: var(--dx-radius-card);
+      box-shadow: none;
+    }
+    .value, .amount, .statistic-value, .kpi-value, .block-amount {
+      color: var(--dx-text-primary);
+      font-variant-numeric: tabular-nums;
+    }
+  }
+
+  .main-header {
+    font-family: var(--dx-font-sans);
+    color: var(--dx-text-primary);
+    background: var(--dx-surface-card);
+    border-bottom: 1px solid var(--dx-border-subtle);
+    box-shadow: none;
+  }
+
+  .dx-quick-actions {
+    background: var(--dx-surface-card);
+    border: 1px solid var(--dx-border-subtle);
+    border-radius: var(--dx-radius-pill);
+    color: var(--dx-text-primary);
+    kbd { background: var(--dx-surface-subtle); color: var(--dx-text-primary); border: 0; }
+  }
+
+  input[nbInput], textarea[nbInput], select, .ng-select .ng-select-container {
+    font-family: var(--dx-font-sans);
+    border-radius: var(--dx-radius-control);
+    box-shadow: none;
+  }
+
+  input[nbInput]:not(.status-danger):not(.status-warning):not(.ng-invalid),
+  textarea[nbInput]:not(.status-danger):not(.status-warning):not(.ng-invalid),
+  .ng-select:not(.ng-invalid) .ng-select-container {
+    background: var(--dx-surface-subtle);
+    border-color: var(--dx-border-subtle);
+    color: var(--dx-text-primary);
+  }
+
+  .ng-select.ng-select-focused:not(.ng-invalid) .ng-select-container,
+  input[nbInput]:focus:not(.status-danger):not(.ng-invalid),
+  textarea[nbInput]:focus:not(.status-danger):not(.ng-invalid) { border-color: var(--dx-border-strong); }
+
+  button[nbButton], a[nbButton] {
+    font-family: var(--dx-font-sans);
+    border-radius: var(--dx-radius-pill);
+    box-shadow: none;
+    transition: background-color var(--dx-duration-fast) ease, border-color var(--dx-duration-fast) ease;
+  }
+
+  button[nbButton].status-primary:not([disabled]):not(.btn-disabled), a[nbButton].status-primary:not([aria-disabled='true']):not(.btn-disabled), .btn-primary:not(:disabled):not(.disabled) {
+    background-color: var(--dx-brand-black);
+    border-color: var(--dx-brand-black);
+    color: var(--dx-brand-on-black);
+    &:hover { background-color: var(--dx-brand-black-hover); border-color: var(--dx-brand-black-hover); }
+  }
+
+  button[nbButton].status-basic:not([disabled]):not(.btn-disabled), a[nbButton].status-basic:not([aria-disabled='true']):not(.btn-disabled), .btn-secondary:not(:disabled):not(.disabled) {
+    background-color: var(--dx-surface-card);
+    border: 1px solid var(--dx-border-subtle);
+    color: var(--dx-text-primary);
+    &:hover { background-color: var(--dx-surface-subtle); border-color: var(--dx-border-strong); }
+  }
+
+  angular2-smart-table table {
+    border-collapse: separate;
+    border-spacing: 0;
+    font-family: var(--dx-font-sans);
+    font-variant-numeric: tabular-nums;
+    color: var(--dx-text-primary);
+    th, td { border-left: 0 !important; border-right: 0 !important; border-bottom: 1px solid var(--dx-border-subtle); }
+    thead th {
+      background: var(--dx-surface-subtle);
+      color: var(--dx-text-secondary);
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    tbody tr:not(.selected):hover > td { background-color: var(--dx-surface-subtle); }
+    tbody td { transition: background-color var(--dx-duration-fast) ease; }
+  }
+
+  ga-status-badge, ga-status-badge > div, ga-status-badge .badge,
+  .dx-badge, .dx-badge-neutral, .dx-badge-active, .dx-badge-positive, .dx-badge-negative {
+    border-radius: var(--dx-radius-pill);
+    font-variant-numeric: tabular-nums;
+  }
+  .dx-badge, .dx-badge-neutral { background: var(--dx-surface-subtle); color: var(--dx-text-primary); }
+  .dx-badge-active { background: var(--dx-brand-black); color: var(--dx-brand-on-black); }
+  .dx-badge-negative { background: var(--dx-status-negative-bg); color: var(--dx-status-negative-text); }
+
+  nb-icon svg { stroke-width: 1.5; }
+
+  @media (prefers-reduced-motion: reduce) {
+    button[nbButton], a[nbButton], angular2-smart-table table tbody td { transition: none; }
+  }
+
 }

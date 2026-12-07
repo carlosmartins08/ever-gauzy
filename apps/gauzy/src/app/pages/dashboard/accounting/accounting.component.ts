@@ -102,8 +102,6 @@ export class AccountingComponent extends TranslationBaseComponent implements Aft
 	/** Every how-many dates the x-axis labels, worked out once per layout on the first tick. */
 	private dateLabelStep = 1;
 	private readonly _elementRef: ElementRef<HTMLElement> = inject(ElementRef);
-	private readonly _currencyPositionPipe = inject(CurrencyPositionPipe);
-	private readonly _currencyPipe = inject(CurrencyPipe);
 	private readonly _themeService = inject(NbThemeService);
 
 	constructor(
@@ -582,11 +580,34 @@ export class AccountingComponent extends TranslationBaseComponent implements Aft
 		});
 	}
 
-	/** Currency plus the organization's symbol position, matching the template's `currency | position`. */
-	private formatCurrency(value: number): string {
-		const currency = this._currencyPipe.transform(value || 0, this.organization?.currency);
-		if (!currency) return String(value || 0);
-		return this._currencyPositionPipe.transform(currency, this.organization?.currencyPosition || CurrencyPosition.LEFT);
+	private currencyFormatter: Intl.NumberFormat;
+	private currencyFormatterKey: string;
+
+	/** One locale-aware formatter for KPIs, rows, accessible data and chart tooltips. */
+	public formatCurrency(value: number): string {
+		const amount = value || 0;
+		let locale = this.translateService.getCurrentLang() || 'en';
+		const currency = this.organization?.currency || 'USD';
+		const key = `${locale}/${currency}`;
+		if (!this.currencyFormatter || this.currencyFormatterKey !== key) {
+			try { new Intl.NumberFormat(locale); } catch (error) {
+				if (!(error instanceof RangeError)) throw error;
+				locale = 'en';
+			}
+			try { this.currencyFormatter = new Intl.NumberFormat(locale, { style: 'currency', currency }); }
+			catch (error) {
+				if (!(error instanceof RangeError)) throw error;
+				return `${new Intl.NumberFormat(locale).format(amount)} ${currency}`;
+			}
+			this.currencyFormatterKey = key;
+		}
+		const position = this.organization?.currencyPosition;
+		if (position !== CurrencyPosition.LEFT && position !== CurrencyPosition.RIGHT) return this.currencyFormatter.format(amount);
+		const parts = this.currencyFormatter.formatToParts(amount);
+		const symbol = parts.filter((part) => part.type === 'currency').map((part) => part.value).join('');
+		const number = parts.filter((part) => part.type !== 'currency' &&
+			!(part.type === 'literal' && /^\s+$/u.test(part.value))).map((part) => part.value).join('').trim();
+		return position === CurrencyPosition.LEFT ? `${symbol} ${number}` : `${number} ${symbol}`;
 	}
 
 	/** Chart labels arrive as display strings; shorten them when they parse, pass them through when not. */
